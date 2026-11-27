@@ -5378,29 +5378,33 @@
         }
 
         function copiarDefinicion(termino, descripcion, btn) {
-            navigator.clipboard.writeText(`${termino}: ${descripcion}`);
-            const textoOriginal = btn.innerHTML;
-            btn.innerHTML = `<span>✓</span> Copiado`;
-            btn.classList.add('text-emerald-700', 'bg-emerald-50', 'border-emerald-200');
-            setTimeout(() => {
-                btn.innerHTML = textoOriginal;
-                btn.classList.remove('text-emerald-700', 'bg-emerald-50', 'border-emerald-200');
-            }, 1800);
-        }
+    const textoSeguro = `${termino || ""}: ${descripcion || ""}`;
+    navigator.clipboard.writeText(textoSeguro);
+    const textoOriginal = btn.innerHTML;
+    btn.innerHTML = `<span>✓</span> Copiado`;
+    btn.classList.add("text-emerald-700", "bg-emerald-50", "border-emerald-200");
+    setTimeout(() => {
+        btn.innerHTML = textoOriginal;
+        btn.classList.remove("text-emerald-700", "bg-emerald-50", "border-emerald-200");
+    }, 1800);
+}
 
-        function renderizarTarjetaPrenda(llave, etiquetaSuperior = "Ficha Técnica • Indumentaria") {
+function renderizarTarjetaPrenda(llave, etiquetaSuperior = "Ficha Técnica • Indumentaria") {
     const prenda = diccionarioRopa[llave] || {};
+    const nombrePrenda = typeof llave === "string" ? llave : String(llave || "Prenda");
     const descripcionTexto = typeof prenda.descripcion === "string" && prenda.descripcion.trim()
         ? prenda.descripcion
         : "Descripción pendiente por completar.";
-    const imgUrl = prenda.imagen || IMAGEN_RESPALDO;
-    const llaveSegura = String(llave).replace(/'/g, "\\'");
+    const imgUrl = typeof prenda.imagen === "string" && prenda.imagen.trim()
+        ? prenda.imagen.trim()
+        : IMAGEN_RESPALDO;
+    const llaveSegura = nombrePrenda.replace(/'/g, "\\'");
     const descSegura = descripcionTexto.replace(/'/g, "\\'").replace(/"/g, "&quot;");
 
     return `
         <article class="bg-white border border-stone-200/90 rounded-3xl overflow-hidden shadow-xl shadow-stone-200/50 flex flex-col md:flex-row animate-fade-up">
             <div class="md:w-2/5 bg-stone-100 relative overflow-hidden group min-h-[260px]">
-                <img src="${imgUrl}" alt="${llaveSegura}" onerror="this.src='${IMAGEN_RESPALDO}'"
+                <img src="${imgUrl}" alt="${llaveSegura}" onerror="this.onerror=null; this.src='${IMAGEN_RESPALDO}'"
                     class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-60"></div>
             </div>
@@ -5416,7 +5420,7 @@
                         </button>
                     </div>
                     <h3 class="font-editorial text-3xl sm:text-4xl font-bold text-stone-900 capitalize pt-1">
-                        ${llave}
+                        ${nombrePrenda}
                     </h3>
                     <div class="w-12 h-0.5 bg-stone-900/20 rounded-full"></div>
                     <p class="text-stone-600 text-base leading-relaxed pt-1">
