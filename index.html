@@ -155,11 +155,6 @@
 
     <!-- SCRIPT -->
     <script>
-        // =========================================================================
-        // 1. PEGA AQUÍ DENTRO TUS 1,007 DEFINICIONES CON SU ESTRUCTURA ORIGINAL:
-        // Ejemplo:
-        // 'Blusa': { descripcion: '...', imagen: '...' },
-        // =========================================================================
         const diccionarioBase = {
             'Blusa': {
                 descripcion: 'Prenda de vestir femenina, ligera y generalmente holgada, confeccionada en telas suaves como seda, gasa o algodón. Cubre el torso y suele contar con detalles decorativos como pliegues, encajes o botones; se combina con faldas o pantalones tanto en atuendos casuales como formales.',
@@ -5336,7 +5331,7 @@
             },
         }
 
-// Combinamos tu diccionario base con cualquier prenda nueva guardada en el navegador
+// Combinamar diccionario base con cualquier prenda nueva guardada en el navegador
         const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web')) || {};
         let diccionarioRopa = { ...diccionarioBase, ...guardadosLocales };
 
