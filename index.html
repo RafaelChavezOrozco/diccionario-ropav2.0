@@ -4816,10 +4816,22 @@
                 descripcion: 'Calzado femenino elegante de corte escotado que estiliza el pie, por lo general con tacón alto, medio o de aguja, diseñado para eventos formales, oficina o salidas de noche.',
                 imagen: 'https://http2.mlstatic.com/D_NQ_NP_789820-MLM110180539587_042026-O-zapatilla-plataforma-negra-con-tira-tacon-grueso-13-cm.webp'
             },
+            'Playera tipo polo': {
+                descripcion: 'Prenda superior casual y semiformal de tejido piqué o algodón transpirable, con cuello camisero doblado, manga corta y una abertura frontal con dos o tres botones.',
+                imagen: 'https://bravo.store/cdn/shop/files/186_a582e53a-4850-4224-98d4-b7e8d04211f7.png?v=1771524962&width=3840'
+            },
+            'Minifalda': {
+                descripcion: 'Prenda inferior femenina de largo corto, generalmente a medio muslo o muy por encima de la rodilla, confeccionada en mezclilla, algodón, piel sintética o telas ligeras.',
+                imagen: 'https://m.media-amazon.com/images/I/71vF2SL8vwL._AC_UY1000_.jpg'
+            },
+            'Traje de baño': {
+                descripcion: 'Prenda diseñada para nadar, tomar el sol o realizar deportes acuáticos, fabricada en tejidos sintéticos elásticos y de secado rápido como licra, poliéster o poliamida.',
+                imagen: 'https://http2.mlstatic.com/D_NQ_NP_672215-MLM92754825082_092025-O-traje-de-bano-de-mujer-sexy-bikini-blanco-mujer-completos.webp'
+            },
         }
 
 // Combinar diccionario base con cualquier prenda nueva guardada en el navegador
-        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v5')) || {};
+        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v6')) || {};
         let diccionarioRopa = { ...diccionarioBase, ...guardadosLocales };
 
         const IMAGEN_RESPALDO = "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80";
