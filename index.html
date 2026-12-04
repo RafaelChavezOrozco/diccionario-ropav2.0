@@ -4832,10 +4832,14 @@
                 descripcion: 'Traje de baño femenino de dos piezas compuesto por un sostén o top superior y una braga o panty inferior que deja descubierto el abdomen, confeccionado en licra o poliamida elástica de secado rápido.',
                 imagen: 'https://http2.mlstatic.com/D_NQ_NP_871767-MLA101437685162_122025-O.webp'
             },
+            'Bata de baño': {
+                descripcion: 'Prenda amplia y envolvente de manga larga confeccionada en algodón de rizo, felpa o microfibra absorbente, abierta al frente con un cinturón de amarre y a veces capucha, diseñada para secar y abrigar el cuerpo al salir de la ducha o alberca.',
+                imagen: 'https://online.habers.com.mx/wp-content/uploads/2020/05/Bata_Sophistique_mayoreo_2.png'
+            },
         }
 
 // Combinar diccionario base con cualquier prenda nueva guardada en el navegador
-        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v7')) || {};
+        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v8')) || {};
         let diccionarioRopa = { ...diccionarioBase, ...guardadosLocales };
 
         const IMAGEN_RESPALDO = "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80";
