@@ -350,7 +350,7 @@
             },
             'Biquini': {
                 descripcion: 'Traje de baño femenino compuesto por dos piezas separadas: un sostén que cubre el busto y una braga que cubre la zona pélvica. Confeccionado en telas elásticas de secado rápido como licra o nailon, es ideal para nadar y tomar el sol.',
-                imagen: 'https://images.unsplash.com/photo-1570976447640-ac859083963f?auto=format&fit=crop&w=400&q=80'
+                imagen: 'https://cdn-images.farfetch-contents.com/24/11/28/08/24112808_61234153_600.jpg'
             },
             'Bañador': {
                 descripcion: 'Prenda de baño de una sola pieza confeccionada en tejidos elásticos y resistentes al cloro o al agua salada. Cubre el torso por completo, ofreciendo sujeción, comodidad y libertad hidrodinámica tanto para natación deportiva como recreativa.',
@@ -4828,10 +4828,14 @@
                 descripcion: 'Prenda diseñada para nadar, tomar el sol o realizar deportes acuáticos, fabricada en tejidos sintéticos elásticos y de secado rápido como licra, poliéster o poliamida.',
                 imagen: 'https://http2.mlstatic.com/D_NQ_NP_672215-MLM92754825082_092025-O-traje-de-bano-de-mujer-sexy-bikini-blanco-mujer-completos.webp'
             },
+            'Bikini': {
+                descripcion: 'Traje de baño femenino de dos piezas compuesto por un sostén o top superior y una braga o panty inferior que deja descubierto el abdomen, confeccionado en licra o poliamida elástica de secado rápido.',
+                imagen: 'https://http2.mlstatic.com/D_NQ_NP_871767-MLA101437685162_122025-O.webp'
+            },
         }
 
 // Combinar diccionario base con cualquier prenda nueva guardada en el navegador
-        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v6')) || {};
+        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v7')) || {};
         let diccionarioRopa = { ...diccionarioBase, ...guardadosLocales };
 
         const IMAGEN_RESPALDO = "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80";
