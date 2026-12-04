@@ -4804,10 +4804,22 @@
                 descripcion: 'Prenda híbrida entre camisa y chaqueta (sobrecamisa) confeccionada en telas gruesas como franela, pana, lana o sarga, con cuello camisero y botones al frente para llevarse abierta o cerrada sobre otras capas.',
                 imagen: 'https://www.aristobrat.in/cdn/shop/files/Shackets_Ecru_7_1080x.jpg?v=1722315561'
             },
+            'Pants': {
+                descripcion: 'Pantalón deportivo holgado o semiajustado confeccionado en algodón, felpa o telas sintéticas ligeras, con cintura elástica y cordón, usado para entrenar, descansar o vestir cómodo a diario.',
+                imagen: 'https://www.urbanofashion.com/cdn/shop/files/koreantrou-cream.jpg?v=1765030838'
+            },
+            'Huaraches': {
+                descripcion: 'Calzado artesanal tradicional mexicano elaborado con tiras de cuero trenzadas sobre una suela plana de piel, hule o caucho, apreciado por su frescura, resistencia y comodidad al caminar.',
+                imagen: 'https://nakedboutique.com/cdn/shop/files/huarache-artesanales-mexico-731606-_1.jpg?v=1700626397'
+            },
+            'Zapatillas': {
+                descripcion: 'Calzado femenino elegante de corte escotado que estiliza el pie, por lo general con tacón alto, medio o de aguja, diseñado para eventos formales, oficina o salidas de noche.',
+                imagen: 'https://http2.mlstatic.com/D_NQ_NP_789820-MLM110180539587_042026-O-zapatilla-plataforma-negra-con-tira-tacon-grueso-13-cm.webp'
+            },
         }
 
 // Combinar diccionario base con cualquier prenda nueva guardada en el navegador
-        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v4')) || {};
+        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v5')) || {};
         let diccionarioRopa = { ...diccionarioBase, ...guardadosLocales };
 
         const IMAGEN_RESPALDO = "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80";
