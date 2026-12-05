@@ -4836,10 +4836,18 @@
                 descripcion: 'Prenda amplia y envolvente de manga larga confeccionada en algodón de rizo, felpa o microfibra absorbente, abierta al frente con un cinturón de amarre y a veces capucha, diseñada para secar y abrigar el cuerpo al salir de la ducha o alberca.',
                 imagen: 'https://online.habers.com.mx/wp-content/uploads/2020/05/Bata_Sophistique_mayoreo_2.png'
             },
+            'Gabardina': {
+                descripcion: 'Abrigo largo o a media pierna de corte estructurado con solapas anchas, botonadura sencilla o doble y cinturón ajustable, confeccionado en tejido compacto de algodón, lana o poliéster para proteger del viento y la lluvia ligera.',
+                imagen: 'https://http2.mlstatic.com/D_NQ_NP_609103-CBT97442364710_112025-O-chaqueta-casual-gabardina-abrigo-largo-para-mujer-e-invier.webp'
+            },
+            'Mocasín': {
+                descripcion: 'Calzado cómodo y versátil de piel, ante o materiales sintéticos que no lleva cordones ni hebillas, caracterizado por una costura visible sobre el empeine y usado tanto en atuendos casuales como formales.',
+                imagen: 'https://brantano.com.mx/cdn/shop/files/JR15760_MIEPIEBO_6.jpg?v=1712586662'
+            },
         }
 
 // Combinar diccionario base con cualquier prenda nueva guardada en el navegador
-        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v8')) || {};
+        const guardadosLocales = JSON.parse(localStorage.getItem('diccionario_ropa_web_v9')) || {};
         let diccionarioRopa = { ...diccionarioBase, ...guardadosLocales };
 
         const IMAGEN_RESPALDO = "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=600&q=80";
